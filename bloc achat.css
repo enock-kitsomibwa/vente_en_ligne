@@ -1,0 +1,101 @@
+body{
+    font-family: century;
+}
+
+span{
+    color: black;
+    background-color: #e6a14d;
+}
+header{
+    background-color: #e6a14d;
+    font-size: 1rem;
+    display: flex;
+    justify-content: space-between;
+      
+}
+header nav{
+    float: right;
+    margin-top: 32px;
+}
+nav ul li {
+    display: flex;
+    gap: 100px;
+    display: block;
+    margin: 1px;
+    display: inline-block;
+   
+   
+}
+header nav ul li a {
+    text-transform: uppercase;
+    margin-right: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+h1{
+    color: brown;
+    background-color: #e6a14d;
+    font-weight: bold;
+}
+h2{
+    font-weight: bold;
+}
+h3{
+    font-weight: bold;
+}
+section{
+    display: flex;
+    margin: 20px;
+
+}
+article{
+    background-color: aqua;
+    flex: 3;
+    text-align: center;
+    border:solid blue;
+    border-radius: 30px;
+}
+img{
+    flex: 3;
+    border-radius: 30px;
+    margin-left: 20px;
+}
+aside{
+    background-color: blue;
+    margin-left: 20px;
+    flex: 1;
+    text-align: center;
+    border:solid black;
+    border-radius: 30px;
+    
+}
+.footer-images{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 15px;
+}
+footer image{
+    width: 100px;}
+.logo-footer{
+    width: 100px;
+    height: 100px;
+}
+footer p{
+    background-color: #e6a14d;
+    border: solid black;
+    font-weight: bold;
+    text-align: center;
+    color: #444
+    
+}
+footer a img{
+    background-color: yellowgreen;
+    font-weight: none;
+    height:none;
+    image-rendering: 1px;
+    border:solid black;
+    border-radius: 30px;
+}
+
